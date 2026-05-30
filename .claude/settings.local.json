@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\aaron\\\\Desktop\\\\krypthon\" -ErrorAction SilentlyContinue; if \\(-not \\(Test-Path \"C:\\\\Users\\\\aaron\\\\Desktop\\\\krypthon\"\\)\\) { \"Directory does not exist\" } else { \"Directory exists\" })",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\aaron\\\\Desktop\\\\krypthon\\\\lib\\\\screens\\\\admin\\\\routines\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\aaron\\\\Desktop\\\\krypthon\\\\lib\\\\screens\\\\admin\\\\nutrition\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\aaron\\\\Desktop\\\\krypthon\\\\lib\\\\screens\\\\admin\\\\progress\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\aaron\\\\Desktop\\\\krypthon\\\\lib\\\\screens\\\\admin\\\\messages\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\aaron\\\\Desktop\\\\krypthon\\\\lib\\\\screens\\\\student\\\\tabs\")"
+    ]
+  }
+}
